@@ -1,0 +1,8 @@
+transformers==4.44.2
+torch
+gradio==4.44.1
+sentencepiece
+protobuf
+fitdecode
+pandas
+matplotlib
